@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task 3 – API Fetch Demo</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Task 3 • Fetch Data from Public APIs</h1>
+    <p class="subtitle">HTML • CSS • JavaScript</p>
+  </header>
+
+  <main class="container">
+    <section class="card" id="joke-card">
+      <h2>Random Joke</h2>
+      <p id="joke-text" class="content">Click the button to load a joke.</p>
+      <div class="controls">
+        <button id="joke-btn">Get Joke</button>
+      </div>
+      <p id="joke-error" class="error" aria-live="polite"></p>
+    </section>
+
+    <section class="card" id="cat-card">
+      <h2>Cat Fact</h2>
+      <p id="cat-text" class="content">Click the button to load a cat fact.</p>
+      <div class="controls">
+        <button id="cat-btn">Get Cat Fact</button>
+      </div>
+      <p id="cat-error" class="error" aria-live="polite"></p>
+    </section>
+
+    <section class="card" id="dog-card">
+      <h2>Random Dog</h2>
+      <div class="image-wrap">
+        <img id="dog-img" alt="Random dog will appear here" />
+      </div>
+      <div class="controls">
+        <button id="dog-btn">Get Dog Image</button>
+      </div>
+      <p id="dog-error" class="error" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Built for ApexPlanet 45-Day Internship • Task 3</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
